@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c32">
+  <meta name="description" content="Рабочее пространство администратора MAREA.">
+  <title>Администрирование — MAREA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/css/workers.css">
+  <script type="module" src="/shared/js/workers.js"></script>
+</head>
+<body class="worker-page">
+  <p id="worker-status" class="worker-status" role="status" aria-live="polite">Проверяем доступ к рабочему пространству.</p>
+  <p id="worker-error" class="worker-status worker-error" role="alert" hidden></p>
+  <div id="worker-actions" class="worker-actions wrap" hidden><button class="text-link" type="button" data-sign-out>Выйти <span aria-hidden="true">↗</span></button></div>
+  <main class="worker-shell wrap" data-role="admin" hidden>
+    <header class="worker-header"><div><p class="eyebrow">MAREA · АДМИНИСТРАТОРУ</p><h1>Учётные записи и склад</h1><p>Создавайте аккаунты сотрудников и просматривайте остатки.</p></div><a class="text-link" href="#accounts-title">Добавить аккаунт ↗</a></header>
+    <section class="guidance-card" aria-labelledby="accounts-title"><p class="eyebrow">НАСТРОЙКА ДОСТУПА</p><h2 id="accounts-title">Новый сотрудник</h2><p>Создайте учётную запись и назначьте рабочую роль. Для создания нужен настроенный сервер сайта; при ошибке введённые данные сохраняются.</p>
+      <form id="account-form" class="inventory-form">
+        <label for="account-email">Электронная почта<input id="account-email" name="email" type="email" maxlength="254" autocomplete="off" required></label>
+        <div class="password-field"><label for="account-password">Пароль<input id="account-password" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" aria-describedby="password-help" required></label><small id="password-help">От 12 до 128 символов. Передайте пароль сотруднику безопасным способом.</small></div>
+        <div class="role-field"><label for="account-role">Роль</label><select id="account-role" name="role" required><option value="cook">Повар</option><option value="manager">Менеджер</option><option value="admin">Администратор</option></select></div>
+        <div class="form-buttons"><button class="button" type="submit">Создать аккаунт</button></div>
+        <p class="operation-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="inventory-section" aria-labelledby="food-title"><div class="section-label"><h2 id="food-title">Продуктовые запасы</h2><p>Текущие записи таблицы склада.</p></div><div class="table-wrap"><table><thead><tr><th scope="col">Продукт</th><th scope="col">Дата регистрации</th><th scope="col">Количество, кг</th></tr></thead><tbody id="food-storage-body"></tbody></table></div></section>
+    <section class="inventory-section" aria-labelledby="fish-title"><div class="section-label"><h2 id="fish-title">Рыба</h2><p>Текущие записи поставок рыбы.</p></div><div class="table-wrap"><table><thead><tr><th scope="col">Продукт</th><th scope="col">Дата регистрации</th><th scope="col">Количество, кг</th></tr></thead><tbody id="fish-body"></tbody></table></div></section>
+  </main>
+</body>
+</html>

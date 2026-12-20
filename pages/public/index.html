@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c32">
+  <meta name="description" content="Знакомьтесь: MAREA — концепция рыбного ресторана в тропическом стиле. Морское меню, жизнь без спешки и демоформа бронирования.">
+  <title>MAREA — морепродукты и жизнь без спешки</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/css/public.css">
+  <script src="/shared/js/public.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="MAREA — главная">
+      <svg class="brand-fish" viewBox="0 0 62 34" fill="none" aria-hidden="true"><path d="M6 17C17 1 36 1 47 17 36 33 17 33 6 17Z" stroke="currentColor" stroke-width="1.7"/><path d="m47 17 11-11v22L47 17ZM20 5c8 8 8 16 0 24M7 17h39" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="13" r="1.5" fill="currentColor"/></svg>
+      <span>marea<span class="brand-caption">МОРЕПРОДУКТЫ И ЖИЗНЬ БЕЗ СПЕШКИ</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>Меню <span aria-hidden="true">☰</span></button>
+    <nav id="primary-navigation" class="navigation" aria-label="Основная навигация">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="menu.html">Наше меню</a>
+      <a href="story.html">О нас</a>
+      <a href="visit.html">В гостях у нас</a>
+      <a class="button button-small" href="/pages/auth/login.html">Вход для сотрудников <span aria-hidden="true">↗</span></a>
+      <button class="button button-small" type="button" data-reserve hidden>Забронировать столик <span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-sun" aria-hidden="true">✳</span> ЧУТОЧКУ БЛИЖЕ К РАЮ</p>
+        <h1 id="hero-title">Свежесть <br>моря. <br><em>Тепло для души.</em></h1>
+        <p class="hero-description">Морской воздух. Любимые вкусы на тарелке.<br class="desktop-break"> Почувствуйте неспешный ритм жизни у воды.</p>
+        <div class="hero-actions">
+          <a class="button" href="menu.html">Открыть меню <span aria-hidden="true">↗</span></a>
+          <button class="text-link" type="button" data-reserve hidden>Ваш столик <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="hero-note"><span class="note-line" aria-hidden="true"></span> Морепродукты. Тропическое настроение. Без спешки.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo">
+          <img src="/assets/coast.webp" alt="Бирюзовые волны у залитого солнцем тропического пляжа" width="1400" height="934" fetchpriority="high">
+          <div class="photo-caption"><span>МЕНЬШЕ СПЕШКИ.</span><span>БОЛЬШЕ МОРЯ.</span></div>
+        </div>
+        <div class="sun-stamp" aria-hidden="true"><span>ДЫШИТЕ МОРЕМ</span><svg viewBox="0 0 70 70" fill="none"><circle cx="35" cy="35" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M35 3v12m0 40v12M3 35h12m40 0h12M12 12l9 9m28 28 9 9M12 58l9-9m28-28 9-9M23 6l5 12m14 34 5 12M6 23l12 5m34 14 12 5M6 47l12-5m34-14 12-5M23 64l5-12M42 18l5-12" stroke="currentColor" stroke-width="1.5"/></svg><span>ЕШЬТЕ С РАДОСТЬЮ</span></div>
+        <svg class="botanical" viewBox="0 0 260 310" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.2"><path d="M32 300C92 223 112 127 204 20M99 201C52 178 33 134 25 96c46 11 78 48 74 105ZM121 153c-38-27-48-70-44-103 38 19 60 56 44 103ZM148 109c-21-36-14-72 0-103 27 30 30 66 0 103ZM105 193c47 10 88-8 119-38-48-17-93-2-119 38ZM132 145c50 5 90-20 110-50-45-7-87 9-110 50ZM160 98c43-2 73-26 90-57-41-1-72 18-90 57ZM70 247c-43-16-69-46-69-84 44 4 75 39 69 84ZM72 244c51 13 96 1 127-26-47-21-97-13-127 26Z"/><path d="m26 97 73 104M77 51l44 102M148 6v103m76 46-119 38M242 95l-110 50M250 41l-90 57M1 163l69 84m129-29L72 244"/></g></svg>
+        <span class="coast-coordinate">С МЫСЛЯМИ О МОРЕ. ВСЕГДА.</span>
+      </div>
+    </section>
+
+    <div class="coastal-ribbon" aria-label="Наша философия"><div class="wrap ribbon-inner"><span>ИЗ МОРЯ К СТОЛУ</span><span aria-hidden="true">✳</span><span>ВДОХНОВЛЕНО ОСТРОВАМИ</span><span aria-hidden="true">✳</span><span>СДЕЛАНО С ДУШОЙ</span><span aria-hidden="true">✳</span><span>НАСЛАЖДАЙТЕСЬ НЕ СПЕША</span></div></div>
+
+    <section id="menu" class="menu-section wrap section-space" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВКУС ПОБЕРЕЖЬЯ</p><h2 id="menu-title">Немного моря. <br><em>Много вкуса.</em></h2></div>
+        <p>Понятные продукты. Яркие тропические нотки. <br>В хорошей компании еда становится ещё вкуснее.</p>
+      </div>
+      <div class="menu-toolbar">
+        <span class="menu-footnote">Четыре фаворита — и целое побережье новых вкусов.</span>
+        <a class="text-link" href="menu.html">Смотреть всё меню <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="menu-grid">
+        <article class="dish-card" data-category="seafood">
+          <div class="dish-photo"><img src="/assets/salmon.webp" alt="Обжаренный лосось со свежими овощами и зеленью" width="800" height="533" loading="lazy"><span class="dish-badge">ФАВОРИТ MAREA</span></div>
+          <div class="dish-heading"><h3>Солнечный лосось</h3><span class="dish-price">$28</span></div>
+          <p>Обжаренный лосось, сальса из авокадо, сезонная зелень и цитрусовая заправка.</p>
+          <span class="dish-meta">ИЗ МОРЯ <span aria-hidden="true">·</span> ЯРКО И СВЕЖО</span>
+        </article>
+        <article class="dish-card" data-category="seafood">
+          <div class="dish-photo"><img src="/assets/shrimp.webp" alt="Большая миска розовых креветок в панцире" width="800" height="533" loading="lazy"></div>
+          <div class="dish-heading"><h3>Креветки для компании</h3><span class="dish-price">$24</span></div>
+          <p>Креветки в панцире, сок лайма и тёплое чесночное масло. Ешьте руками!</p>
+          <span class="dish-meta">ИЗ МОРЯ <span aria-hidden="true">·</span> ЧТОБЫ ДЕЛИТЬСЯ</span>
+        </article>
+        <article class="dish-card" data-category="garden">
+          <div class="dish-photo"><img src="/assets/salad.webp" alt="Яркий боул с авокадо, нутом и свежими овощами" width="800" height="533" loading="lazy"><span class="dish-badge badge-light">НЕМНОГО ЗЕЛЁНОЙ РАДОСТИ</span></div>
+          <div class="dish-heading"><h3>Островной боул</h3><span class="dish-price">$18</span></div>
+          <p>Авокадо, хрустящие овощи, нут и листовая зелень с яркой цитрусовой заправкой.</p>
+          <span class="dish-meta">С ГРЯДКИ <span aria-hidden="true">·</span> НА РАСТИТЕЛЬНОЙ ОСНОВЕ</span>
+        </article>
+        <article class="dish-card" data-category="drinks">
+          <div class="dish-photo"><img src="/assets/drink.webp" alt="Яркие тропические коктейли с дольками лайма" width="800" height="533" loading="lazy"></div>
+          <div class="dish-heading"><h3>Золотой час</h3><span class="dish-price">$12</span></div>
+          <p>Тропические фрукты, свежий лайм и островное настроение. Ваш закат в бокале.</p>
+          <span class="dish-meta">ИЗ БАРА <span aria-hidden="true">·</span> СМАКУЙТЕ НЕ СПЕША</span>
+        </article>
+      </div>
+      <p class="menu-disclaimer">Примерные блюда и цены в долларах США для концепции ресторана. Перед заказом уточняйте состав и аллергены в настоящем ресторане.</p>
+    </section>
+
+    <section id="story" class="story-section" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <div class="story-image"><img src="/assets/fish.webp" alt="Свежая целая рыба с лимоном на деревянном столе" width="800" height="533" loading="lazy"><span class="image-tag">ПРОСТЫЕ ПРОДУКТЫ. <br>ОСОБЕННЫЕ МГНОВЕНИЯ.</span></div>
+        <div class="story-copy"><p class="eyebrow">ФИЛОСОФИЯ MAREA</p><h2 id="story-title">Жизнь вкуснее <br><em>у воды.</em></h2><p>Marea означает «прилив». Наша идея проста: морепродукты, яркие островные вкусы и стол, за которым быстрый обед превращается в долгий разговор.</p><a class="text-link" href="story.html">Познакомиться с MAREA <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section id="visit" class="visit-section section-space" aria-labelledby="visit-title">
+      <div class="wrap home-visit">
+        <div><p class="eyebrow">ПРИСАЖИВАЙТЕСЬ</p><h2 id="visit-title">Маленький побег. <br><em>Место за нашим столом.</em></h2><p>Посмотрите примерное расписание и попробуйте демоформу бронирования.</p></div>
+        <a class="button button-cream" href="visit.html">Спланировать визит <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="footer-brand" href="index.html">marea<span aria-hidden="true"> ✳</span></a><nav class="footer-navigation" aria-label="Навигация в подвале"><a href="index.html">Главная</a><a href="menu.html">Меню</a><a href="story.html">О нас</a><a href="visit.html">В гостях у нас</a></nav><a class="staff-entry" href="/pages/auth/login.html">Вход для сотрудников</a><span>© <span id="year">2026</span> MAREA · Концепция ресторана</span></footer>
+  <noscript><p class="wrap menu-disclaimer">Включите JavaScript, чтобы попробовать демоформу бронирования. Этот сайт-концепция не принимает настоящие бронирования.</p></noscript>
+
+  <dialog id="reservation-dialog" aria-labelledby="reservation-title" aria-describedby="reservation-description">
+    <button class="dialog-close" type="button" aria-label="Закрыть демоформу бронирования">×</button>
+    <p class="eyebrow">СТОЛИК ДЛЯ МАЛЕНЬКОЙ МЕЧТЫ</p>
+    <h2 id="reservation-title">Найдите время <br><em>для себя.</em></h2>
+    <p id="reservation-description">Попробуйте демоформу бронирования. Это демонстрация: данные не отправляются и не сохраняются, столик не бронируется. Используйте вымышленные данные.</p>
+    <form id="reservation-form">
+      <label>Ваше имя<input name="name" autocomplete="off" maxlength="80" placeholder="Имя для примера" required></label>
+      <label>Электронная почта<input name="email" type="email" autocomplete="off" maxlength="254" placeholder="alex@example.com" required></label>
+      <div class="form-row"><label>Дата<input name="date" type="date" required></label><label><span id="time-label">Время</span><select name="time" aria-labelledby="time-label" required><option value="">Выберите время</option><option>12:00</option><option>13:30</option><option>18:00</option><option>19:30</option><option>21:00</option></select></label></div>
+      <label><span id="guests-label">Гости</span><select name="guests" aria-labelledby="guests-label" required><option value="">Сколько вас будет?</option><option value="1">Только я</option><option value="2">2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6 гостей</option></select></label>
+      <button class="button" type="submit">Посмотреть пример брони <span aria-hidden="true">↗</span></button>
+    </form>
+    <p id="reservation-result" class="reservation-result" role="status" aria-live="polite" hidden></p>
+    <button class="text-link preview-reset" type="button" hidden>Попробовать ещё раз <span aria-hidden="true">↗</span></button>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c32">
+  <meta name="description" content="Безопасный вход сотрудников MAREA.">
+  <title>Вход для сотрудников — MAREA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/css/workers.css">
+  <script type="module" src="/shared/js/login.js"></script>
+</head>
+<body class="worker-page">
+  <main class="auth-shell wrap">
+    <a class="text-link" href="/index.html">На сайт ресторана <span aria-hidden="true">↗</span></a>
+    <section class="auth-card" aria-labelledby="login-title">
+      <p class="eyebrow">MAREA · СОТРУДНИКАМ</p>
+      <h1 id="login-title">Вход в рабочее пространство</h1>
+      <p>Используйте учётные данные, выданные администратором.</p>
+      <noscript><p>Для безопасного входа включите JavaScript в браузере.</p></noscript>
+      <form id="login-form" method="post">
+        <label for="email">Электронная почта</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button" type="submit" disabled>Войти <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="login-status" class="form-status" role="alert" aria-live="assertive" hidden></p>
+    </section>
+  </main>
+</body>
+</html>

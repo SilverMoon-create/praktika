@@ -1,0 +1,19 @@
+{
+  "name": "marea-restaurant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Концепция сайта рыбного ресторана в тропическом стиле",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test:unit": "node --test tests/*.test.js",
+    "test": "npm run test:unit && playwright test"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@playwright/test": "^1.66.0"
+  }
+}

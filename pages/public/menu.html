@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c32">
+  <meta name="description" content="Демонстрационное меню MAREA: закуски, рыба и морепродукты, овощные блюда, тропические десерты и яркие напитки.">
+  <title>Наше меню — MAREA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/shared/css/public.css">
+  <script src="/shared/js/public.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="MAREA — главная">
+      <svg class="brand-fish" viewBox="0 0 62 34" fill="none" aria-hidden="true"><path d="M6 17C17 1 36 1 47 17 36 33 17 33 6 17Z" stroke="currentColor" stroke-width="1.7"/><path d="m47 17 11-11v22L47 17ZM20 5c8 8 8 16 0 24M7 17h39" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="13" r="1.5" fill="currentColor"/></svg>
+      <span>marea<span class="brand-caption">МОРЕПРОДУКТЫ И ЖИЗНЬ БЕЗ СПЕШКИ</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden>Меню <span aria-hidden="true">☰</span></button>
+    <nav id="primary-navigation" class="navigation" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="menu.html" aria-current="page">Наше меню</a>
+      <a href="story.html">О нас</a>
+      <a href="visit.html">В гостях у нас</a>
+      <a class="button button-small" href="/pages/auth/login.html">Вход для сотрудников <span aria-hidden="true">↗</span></a>
+      <button class="button button-small" type="button" data-reserve hidden>Забронировать столик <span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-intro wrap" aria-labelledby="menu-title">
+      <nav class="breadcrumb" aria-label="Навигационная цепочка"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span>Наше меню</span></nav>
+      <div class="page-intro-grid">
+        <div><p class="eyebrow">ВКУС ПОБЕРЕЖЬЯ</p><h1 id="menu-title">Навстречу вкусу. <br><em>Навстречу солнцу.</em></h1><p class="page-lead">Для начала — закуски. Затем — щедрые дары моря. <br>И обязательно что-нибудь сладкое, чтобы остаться подольше.</p></div>
+        <div class="intro-note"><span class="tiny-sun" aria-hidden="true">✳</span><p>20 поводов <br>остаться подольше.</p><span>ПРИМЕР МЕНЮ · ДОЛЛАРЫ США</span></div>
+      </div>
+    </section>
+
+    <div class="menu-photo-strip wrap" aria-label="Блюда и напитки из примерного меню">
+      <img src="/assets/salmon.webp" alt="Обжаренный лосось со свежими овощами и зеленью" width="800" height="533">
+      <img src="/assets/shrimp.webp" alt="Большая миска розовых креветок в панцире" width="800" height="533">
+      <img src="/assets/salad.webp" alt="Яркий боул с авокадо, нутом и свежими овощами" width="800" height="533">
+      <img src="/assets/drink.webp" alt="Яркие тропические коктейли с дольками лайма" width="800" height="533">
+    </div>
+
+    <section id="menu" class="full-menu wrap" aria-label="Примерное меню блюд и напитков">
+      <div class="menu-toolbar">
+        <div class="menu-filters" role="group" aria-label="Категории меню" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Всё меню</button>
+          <button type="button" data-filter="starters" aria-pressed="false">Закуски</button>
+          <button type="button" data-filter="seafood" aria-pressed="false">Из моря</button>
+          <button type="button" data-filter="garden" aria-pressed="false">С грядки</button>
+          <button type="button" data-filter="sweets" aria-pressed="false">Десерты</button>
+          <button type="button" data-filter="drinks" aria-pressed="false">Напитки</button>
+        </div>
+        <span class="menu-footnote">Вкусные поводы никуда не спешить.</span>
+      </div>
+      <p id="menu-status" class="sr-only" role="status" aria-live="polite"></p>
+
+      <section class="menu-category" data-menu-category="starters" aria-labelledby="starters-title">
+        <div class="category-heading"><p class="eyebrow">01 / ЗАКУСКИ</p><h2 id="starters-title">Для начала.</h2><p>На общий стол. <br>Или только для себя. Мы поймём.</p></div>
+        <div class="menu-items">
+          <article class="dish-card" data-category="starters"><div class="dish-heading"><h3>Тартар из тунца</h3><span class="dish-price">$16</span></div><p>Нарезанный сырой тунец, манго, огурец, кунжут и яркая заправка с лаймом.</p><span class="dish-meta">СВЕЖЕСТЬ ЦИТРУСОВ</span></article>
+          <article class="dish-card" data-category="starters"><div class="dish-heading"><h3>Хрустящие кальмары</h3><span class="dish-price">$15</span></div><p>Золотистые кальмары, лимон, свежая петрушка и айоли с чили и лаймом.</p><span class="dish-meta">ХРУСТЯЩИЙ МОМЕНТ</span></article>
+          <article class="dish-card" data-category="starters"><div class="dish-heading"><h3>Креветки в кокосе</h3><span class="dish-price">$16</span></div><p>Хрустящие креветки в кокосовой панировке с пикантным ананасовым соусом.</p><span class="dish-meta">ВДОХНОВЛЕНО ОСТРОВАМИ</span></article>
+          <article class="dish-card" data-category="starters"><div class="dish-heading"><h3>Устрицы на льду</h3><span class="dish-price">$18</span></div><p>Четыре сырые устрицы, соус миньонет с шалотом, свежий лимон и вкус океана.</p><span class="dish-meta">МОРСКОЕ НАЧАЛО</span></article>
+        </div>
+      </section>
+
+      <section class="menu-category" data-menu-category="seafood" aria-labelledby="seafood-title">
+        <div class="category-heading"><p class="eyebrow">02 / ГЛАВНОЕ БЛЮДО</p><h2 id="seafood-title">Из моря.</h2><p>Морепродукты в главной роли. <br>Солнце в каждой детали.</p></div>
+        <div class="menu-items">
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Солнечный лосось</h3><span class="dish-price">$28</span></div><p>Обжаренный лосось, сальса из авокадо, сезонная зелень и цитрусовая заправка.</p><span class="dish-meta">ФАВОРИТ MAREA</span></article>
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Креветки для компании</h3><span class="dish-price">$24</span></div><p>Креветки в панцире, сок лайма и тёплое чесночное масло. Ешьте руками!</p><span class="dish-meta">ЧТОБЫ ДЕЛИТЬСЯ</span></article>
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Рыбное карри с кокосом</h3><span class="dish-price">$29</span></div><p>Белая рыба в кокосовом бульоне с имбирём, лемонграссом, рисом жасмин и лаймом.</p><span class="dish-meta">ОСТРОВНОЕ ТЕПЛО</span></article>
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Сибас на гриле</h3><span class="dish-price">$32</span></div><p>Филе сибаса, зелень на гриле, мятый картофель и заправка с травами и лаймом.</p><span class="dish-meta">НЕМНОГО ОГНЯ И МОРЯ</span></article>
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Рыбные тако «Баха»</h3><span class="dish-price">$22</span></div><p>Три хрустящих тако с рыбой, капустным салатом, авокадо и кремом с чипотле.</p><span class="dish-meta">ОТПУСК В ЛАДОНЯХ</span></article>
+          <article class="dish-card" data-category="seafood"><div class="dish-heading"><h3>Рыба в лимонном масле</h3><span class="dish-price">$30</span></div><p>Обжаренная белая рыба, масло с каперсами, сезонные овощи и лимон.</p><span class="dish-meta">ПРОСТО И С ДУШОЙ</span></article>
+        </div>
+      </section>
+
+      <section class="menu-category" data-menu-category="garden" aria-labelledby="garden-title">
+        <div class="category-heading"><p class="eyebrow">03 / НЕМНОГО ЗЕЛЕНИ</p><h2 id="garden-title">С грядки.</h2><p>Яркие краски. Насыщенный вкус. <br>Зелёная сторона побережья.</p></div>
+        <div class="menu-items">
+          <article class="dish-card" data-category="garden"><div class="dish-heading"><h3>Островной боул</h3><span class="dish-price">$18</span></div><p>Авокадо, хрустящие овощи, нут и листовая зелень с яркой цитрусовой заправкой.</p><span class="dish-meta">НА РАСТИТЕЛЬНОЙ ОСНОВЕ</span></article>
+          <article class="dish-card" data-category="garden"><div class="dish-heading"><h3>Цветная капуста на гриле</h3><span class="dish-price">$20</span></div><p>Запечённая цветная капуста, кокосовый рис, обжаренные семечки и зелёный соус.</p><span class="dish-meta">ЗОЛОТИСТО И ЩЕДРО</span></article>
+          <article class="dish-card" data-category="garden"><div class="dish-heading"><h3>Салат с манго и авокадо</h3><span class="dish-price">$16</span></div><p>Спелое манго, авокадо, огурец, молодые листья салата, мята и заправка с лаймом.</p><span class="dish-meta">ГЛОТОК СВЕЖЕСТИ</span></article>
+        </div>
+      </section>
+
+      <section class="menu-category" data-menu-category="sweets" aria-labelledby="sweets-title">
+        <div class="category-heading"><p class="eyebrow">04 / ОСТАНЬТЕСЬ НА ДЕСЕРТ</p><h2 id="sweets-title">На сладкое.</h2><p>Потому что лучшие обеды <br>не заканчиваются основным блюдом.</p></div>
+        <div class="menu-items">
+          <article class="dish-card" data-category="sweets"><div class="dish-heading"><h3>Кокосовая панна-котта</h3><span class="dish-price">$10</span></div><p>Нежный кокосовый крем, маракуйя и поджаренная кокосовая стружка.</p><span class="dish-meta">НЕЖНОСТЬ И СОЛНЦЕ</span></article>
+          <article class="dish-card" data-category="sweets"><div class="dish-heading"><h3>Ананас на гриле</h3><span class="dish-price">$9</span></div><p>Тёплый карамелизированный ананас, ванильное мороженое и немного лайма.</p><span class="dish-meta">ЗОЛОТЫЕ МГНОВЕНИЯ</span></article>
+          <article class="dish-card" data-category="sweets"><div class="dish-heading"><h3>Лаймовый чизкейк</h3><span class="dish-price">$11</span></div><p>Сливочный чизкейк с лаймом на основе из печенья с цитрусовой цедрой.</p><span class="dish-meta">ЕЩЁ ОДНУ ЛОЖЕЧКУ</span></article>
+        </div>
+      </section>
+
+      <section class="menu-category" data-menu-category="drinks" aria-labelledby="drinks-title">
+        <div class="category-heading"><p class="eyebrow">05 / ПОДНИМЕМ БОКАЛЫ</p><h2 id="drinks-title">Что-нибудь выпить.</h2><p>Закат в бокале. <br>С алкоголем или без.</p></div>
+        <div class="menu-items">
+          <article class="dish-card" data-category="drinks"><div class="dish-heading"><h3>Золотой час</h3><span class="dish-price">$12</span></div><p>Белый ром, тропические фрукты, свежий лайм и островное настроение.</p><span class="dish-meta">КОКТЕЙЛЬ · СОДЕРЖИТ АЛКОГОЛЬ</span></article>
+          <article class="dish-card" data-category="drinks"><div class="dish-heading"><h3>Кокосовый бриз</h3><span class="dish-price">$8</span></div><p>Кокосовая вода, ананас, лайм и газированная вода со льдом.</p><span class="dish-meta">БЕЗ АЛКОГОЛЯ</span></article>
+          <article class="dish-card" data-category="drinks"><div class="dish-heading"><h3>Спритц с маракуйей</h3><span class="dish-price">$11</span></div><p>Маракуйя, просекко, содовая и апельсиновая цедра. Чтобы смаковать не спеша.</p><span class="dish-meta">КОКТЕЙЛЬ · СОДЕРЖИТ АЛКОГОЛЬ</span></article>
+          <article class="dish-card" data-category="drinks"><div class="dish-heading"><h3>Холодный каркаде</h3><span class="dish-price">$6</span></div><p>Чай каркаде, свежая мята, немного лайма и сироп агавы.</p><span class="dish-meta">БЕЗ АЛКОГОЛЯ</span></article>
+        </div>
+      </section>
+      <aside class="menu-notice"><span class="tiny-sun" aria-hidden="true">✳</span><div><h2>Небольшое уточнение перед заказом.</h2><p>Это примерные блюда и цены в долларах США для концепции ресторана, а не действующее меню. Фото приведены для иллюстрации. В составе могут быть аллергены; перед заказом уточняйте состав, соответствие вашим ограничениям в питании и безопасность сырых морепродуктов в настоящем ресторане.</p></div></aside>
+    </section>
+
+    <section class="visit-section section-space" aria-labelledby="menu-visit-title"><div class="wrap home-visit"><div><p class="eyebrow">ВКУСНАЯ ЕДА. ПРЕКРАСНАЯ КОМПАНИЯ.</p><h2 id="menu-visit-title">Приходите с аппетитом. <br><em>Оставайтесь ради атмосферы.</em></h2></div><a class="button button-cream" href="visit.html">Спланировать визит <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="footer-brand" href="index.html">marea<span aria-hidden="true"> ✳</span></a><nav class="footer-navigation" aria-label="Навигация в подвале"><a href="index.html">Главная</a><a href="menu.html">Меню</a><a href="story.html">О нас</a><a href="visit.html">В гостях у нас</a></nav><a class="staff-entry" href="/pages/auth/login.html">Вход для сотрудников</a><span>© <span id="year">2026</span> MAREA · Концепция ресторана</span></footer>
+  <noscript><p class="wrap menu-disclaimer">Включите JavaScript, чтобы попробовать демоформу бронирования. Этот сайт-концепция не принимает настоящие бронирования.</p></noscript>
+  <dialog id="reservation-dialog" aria-labelledby="reservation-title" aria-describedby="reservation-description">
+    <button class="dialog-close" type="button" aria-label="Закрыть демоформу бронирования">×</button>
+    <p class="eyebrow">СТОЛИК ДЛЯ МАЛЕНЬКОЙ МЕЧТЫ</p>
+    <h2 id="reservation-title">Найдите время <br><em>для себя.</em></h2>
+    <p id="reservation-description">Попробуйте демоформу бронирования. Это демонстрация: данные не отправляются и не сохраняются, столик не бронируется. Используйте вымышленные данные.</p>
+    <form id="reservation-form">
+      <label>Ваше имя<input name="name" autocomplete="off" maxlength="80" placeholder="Имя для примера" required></label>
+      <label>Электронная почта<input name="email" type="email" autocomplete="off" maxlength="254" placeholder="alex@example.com" required></label>
+      <div class="form-row"><label>Дата<input name="date" type="date" required></label><label><span id="time-label">Время</span><select name="time" aria-labelledby="time-label" required><option value="">Выберите время</option><option>12:00</option><option>13:30</option><option>18:00</option><option>19:30</option><option>21:00</option></select></label></div>
+      <label><span id="guests-label">Гости</span><select name="guests" aria-labelledby="guests-label" required><option value="">Сколько вас будет?</option><option value="1">Только я</option><option value="2">2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6 гостей</option></select></label>
+      <button class="button" type="submit">Посмотреть пример брони <span aria-hidden="true">↗</span></button>
+    </form>
+    <p id="reservation-result" class="reservation-result" role="status" aria-live="polite" hidden></p>
+    <button class="text-link preview-reset" type="button" hidden>Попробовать ещё раз <span aria-hidden="true">↗</span></button>
+  </dialog>
+</body>
+</html>

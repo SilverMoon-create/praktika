@@ -1,0 +1,54 @@
+@import url('/shared/css/public.css');
+
+.worker-page { min-height: 100vh; background: var(--sand); }
+.auth-shell { display: grid; align-content: center; min-height: 100vh; max-width: 560px; padding-block: 48px; }
+.auth-card, .guidance-card { margin-top: 28px; padding: clamp(28px, 6vw, 54px); background: var(--coconut); border: 1px solid var(--line); }
+.auth-card h1, .worker-header h1 { max-width: 620px; font-size: clamp(40px, 5vw, 62px); }
+.auth-card > p:not(.eyebrow), .worker-header > div > p:not(.eyebrow), .guidance-card > p:not(.eyebrow), .section-label p { color: var(--muted); font-size: 14px; line-height: 1.8; }
+.auth-card form { margin-top: 28px; }
+.form-status { margin: 18px 0 0; padding: 12px; border-left: 3px solid var(--coral); background: #f4ddd2; font-size: 13px; line-height: 1.5; }
+.worker-status { width: min(1280px, calc(100% - 112px)); margin: 28px auto; color: var(--muted); font-size: 14px; }
+.worker-actions { display: flex; flex-wrap: wrap; gap: 24px; justify-content: flex-end; margin-top: 18px; }
+.worker-error { color: #812f1c; }
+.worker-shell { padding-block: 48px 80px; }
+.worker-header { display: flex; align-items: start; justify-content: space-between; gap: 28px; padding-bottom: 42px; border-bottom: 1px solid var(--line); }
+.worker-header .text-link { flex: 0 0 auto; }
+.inventory-section { padding-block: 40px; border-bottom: 1px solid var(--line); }
+.section-label { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 20px; }
+.section-label h2, .guidance-card h2 { font-size: clamp(28px, 3vw, 38px); }
+.section-label p { margin: 0; text-align: right; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--coconut); }
+table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; }
+th, td { padding: 16px 20px; border-bottom: 1px solid var(--line); font-size: 14px; }
+th { background: var(--sea-glass); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+tbody tr:last-child td { border-bottom: 0; }
+.empty-row { color: var(--muted); font-style: italic; }
+.guidance-card { margin: 36px 0 0; }
+.guidance-card h2 { margin-bottom: 14px; }
+.guidance-card p { max-width: 760px; }
+@media (max-width: 650px) {
+  .worker-status { width: calc(100% - 40px); }
+  .worker-shell { padding-block: 30px 54px; }
+  .worker-header, .section-label { align-items: flex-start; flex-direction: column; }
+  .section-label { gap: 5px; }
+  .section-label p { text-align: left; }
+  .worker-header .text-link { margin-top: 4px; }
+  th, td { padding: 14px; }
+}
+
+.inventory-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; padding: 22px; margin-bottom: 22px; border: 1px solid var(--line); background: var(--coconut); }
+.inventory-form label { display: grid; align-content: start; gap: 8px; font-size: 14px; }
+.password-field, .role-field { display: grid; align-content: start; gap: 8px; }
+.inventory-form input, .inventory-form select { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 0; background: white; color: var(--ink); font: inherit; }
+.inventory-form small { color: var(--muted); line-height: 1.5; }
+.form-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; grid-column: 1 / -1; }
+.operation-status { grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.inventory-row-actions .text-link + .text-link { margin-left: 20px; }
+.delete-product { color: #812f1c; }
+.delete-dialog { width: min(480px, calc(100% - 40px)); padding: 28px; border: 1px solid var(--line); background: var(--coconut); color: var(--ink); }
+.delete-dialog::backdrop { background: rgb(0 0 0 / 45%); }
+.delete-dialog h2 { font-size: 28px; }
+.delete-dialog p { margin-block: 20px; line-height: 1.6; overflow-wrap: anywhere; }
+.delete-dialog .form-buttons { justify-content: flex-end; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+@media (max-width: 650px) { .inventory-form { grid-template-columns: 1fr; padding: 16px; } }
